@@ -6,7 +6,7 @@
 - Studying at college (2nd year), learning backend with Node.js
 
 ## Stack
-![skills](https://skillicons.dev/icons?i=html,css,js,nodejs,express,git,next,python,fastapi,postgresql,mysql)
+![skills](https://skillicons.dev/icons?i=html,css,js,nodejs,express,c#,next,python,fastapi,postgresql,mysql)
 
 ## Projects
 - **[Barberossa](https://github.com/owlnikita/barberossa)**: short description. *HTML, CSS, JS, Express, SQLite-3*
